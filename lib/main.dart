@@ -63,11 +63,11 @@ class ProfileCardApp extends StatelessWidget {
                   // Contact details
                   ListTile(
                     leading: Icon(Icons.phone, color: Colors.blueAccent),
-                    title: Text('+256 700 000000'),
+                    title: Text('+256 742443850'),
                   ),
                   ListTile(
                     leading: Icon(Icons.email, color: Colors.blueAccent),
-                    title: Text('agnes@example.com'),
+                    title: Text('musiimentaagnes9@gmail.com.com'),
                   ),
                 ],
               ),
